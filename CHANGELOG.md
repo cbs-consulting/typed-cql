@@ -4,7 +4,7 @@ What changed in each release of typed-cql, newest first. Add your change under "
 the same pull request. To release, raise the version in `package.json` and `plugin.json`, and
 rename "Unreleased" to that version and the date.
 
-## Unreleased
+## 0.1.0 - 2026-12-25
 
 - First version, published on npm as `@cbs-consulting/typed-cql`. `TypedCQL` wraps CAP's
   `SELECT`, `INSERT`, `UPSERT`, `UPDATE` and `DELETE` for one entity, typed by the classes that
